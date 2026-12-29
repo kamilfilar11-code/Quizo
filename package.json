@@ -1,0 +1,13 @@
+{
+  "name": "wielki-teleturniej",
+  "version": "1.2.0",
+  "description": "Wielki Teleturniej multiplayer TV + telefony — 300 pytań i offline mapa Polski",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
