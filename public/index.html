@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d1c">
+  <title>Wielki Teleturniej</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main id="app">
+    <header class="site-header">
+      <div class="brand-mark"><img class="brand-logo" src="/wielki-quiz-logo.jpg" alt="Logo teleturnieju Wielki Quiz"></div>
+      <div id="status" class="connection"><i></i> Połączono</div>
+    </header>
+    <section id="home" class="hero glass">
+      <div class="eyebrow"><span></span> WIECZÓR PEŁEN EMOCJI <span></span></div>
+      <p class="hero-copy">Jedna ekipa. Wiele konkurencji. Jeden zwycięzca.</p>
+      <div class="place-line">JASŁO <b>✦</b> JANUSZKOWICE <b>✦</b> SIEKLÓWKA <b>✦</b> WIELUŃ</div>
+      <div class="home-actions">
+        <button id="hostBtn" class="btn btn-primary"><span>▶</span> Utwórz pokój na TV</button>
+        <div class="join-card">
+          <div class="join-title">DOŁĄCZ DO GRY</div>
+          <input id="code" placeholder="KOD POKOJU" maxlength="6" autocomplete="off">
+          <input id="name" placeholder="Twój pseudonim" maxlength="18" autocomplete="nickname">
+          <button id="joinBtn" class="btn btn-secondary">Dołącz telefonem <span>→</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="game" class="hidden">
+      <div class="game-head glass">
+        <div><div class="eyebrow compact">AKTUALNA KONKURENCJA</div><div id="roundName" class="round-name">Lobby</div></div>
+        <div id="timer" class="timer"></div>
+      </div>
+      <div id="message" class="message"></div>
+      <div id="roomCode" class="room-code"></div>
+      <div id="content" class="content glass"></div>
+      <section class="players-section glass"><div class="section-label">DRUŻYNA <span id="playerCount"></span></div><div id="players" class="players"></div></section>
+      <div id="hostControls"></div>
+    </section>
+    <footer>WIELKI TELETURNIEJ <span>•</span> GRAJ RAZEM</footer>
+  </main>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
